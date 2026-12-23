@@ -1,38 +1,260 @@
-<img align="center" src="https://th.bing.com/th/id/R.433bd94e755b2d616ad8109b03528f3e?rik=s5M%2fSO95XAHWcw&riu=http%3a%2f%2ftheenterpriseworld.com%2fwp-content%2fuploads%2f2022%2f11%2fProgramming-Featured.jpg&ehk=RJU%2bLr3u9X%2f%2fsDZLDa%2bWqpgQAbfzrCRuSWzPz%2bwE5dY%3d&risl=&pid=ImgRaw&r=0"/>
-<h1 align="center">Hello 👋, I'm ENSSAH FAYIA MOMOH</h1>
-<h3 align="center">A passionate, devotional, enthusiastic, and itchy Front-End Developer from LIBERIA</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=efmomoh&label=Profile%20views&color=0e75b6&style=flat" alt="efmomoh" /> </p>
+<div align="center">
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=efmomoh" alt="efmomoh" /></a> </p>
+# 👋 Hi, I'm Enssah Fayia Momoh
 
-<p align="left"> <a href="https://twitter.com/@efmomoh" target="blank"><img src="https://img.shields.io/twitter/follow/@efmomoh?logo=twitter&style=for-the-badge" alt="@efmomoh" /></a> </p>
+### 🚀 ASPIRING SOFTWARE ENGINEER
 
+**Full-Stack Web Developer | Frontend & Backend Development**
 
-- 🔭 I’m currently working on **TO-DO-LIST**
+Building responsive web applications, developing RESTful APIs, and creating database-driven solutions.
 
-- 🌱 I’m currently learning **JavaScript (ES6 Modules, Webpack & Scripting)**
+**JavaScript · Node.js · Express.js · PostgreSQL · MongoDB**
 
-- 👯 I’m looking to collaborate on **HTML & CSS**
-
-- 💬 Ask me about **HTML & CSS**
-
-- 📫 How to reach me **efmomoh25@gmail.com**
-
-- ⚡ Fun fact **I think I am jovial and my hobbies are computer enthusiasts (coding), music, and hangouts on weekends with family and friends.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/@efmomoh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@efmomoh" height="30" width="40" /></a>
-<a href="https://fb.com/https://web.facebook.com/efmomoh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="https://web.facebook.com/efmomoh" height="30" width="40" /></a>
-<a href="https://instagram.com/efmomoh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="efmomoh" height="30" width="40" /></a>
+<p>
+  <a href="https://github.com/efmomoh">
+    <img src="https://komarev.com/ghpvc/?username=efmomoh&label=PROFILE%20VIEWS&color=2563eb&style=flat-square" alt="Profile Views">
+  </a>
+  <a href="https://github.com/efmomoh?tab=followers">
+    <img src="https://img.shields.io/github/followers/efmomoh?label=FOLLOWERS&style=flat-square&color=2563eb" alt="GitHub Followers">
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://developer.android.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+<p>
+  <a href="https://www.linkedin.com/in/efmomoh">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+  <a href="mailto:efmomoh25@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://github.com/efmomoh">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+</p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=efmomoh&show_icons=true&locale=en&layout=compact" alt="efmomoh" /></p>
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=efmomoh&show_icons=true&locale=en" alt="efmomoh" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=efmomoh&" alt="efmomoh" /></p>
+## 👨‍💻 About Me
+
+I'm a **Software Development student at Brigham Young University–Idaho (BYU-Idaho)** with hands-on, project-based experience in frontend and backend web development.
+
+I enjoy building practical software solutions using JavaScript, Node.js, Express.js, PostgreSQL, and MongoDB. My experience includes developing web applications, creating RESTful APIs, integrating databases, and building responsive user interfaces.
+
+I'm continuously improving my technical skills, strengthening my software engineering knowledge, and working on projects that help me grow as a developer.
+
+- 🎓 **Education:** B.Sc. Software Development — BYU-Idaho (In Progress)
+- 💼 **Career Focus:** Software Engineering and Full-Stack Web Development
+- 🌍 **Background:** Liberia | Currently based in China
+- 🔭 **Current Focus:** Backend development, RESTful APIs, and database-driven applications
+- 🌱 **Continuously Learning:** Modern JavaScript, backend architecture, and software engineering practices
+- 🤝 **Interested In:** Junior Developer Roles, Internships, and Collaborative Projects
+- 📧 **Email:** [efmomoh25@gmail.com](mailto:efmomoh25@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/efmomoh](https://www.linkedin.com/in/efmomoh)
+- 🐙 **GitHub:** [github.com/efmomoh](https://github.com/efmomoh)
+
+---
+
+## 🛠️ Technical Skills
+
+### Frontend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,react" alt="Frontend Technologies">
+</p>
+
+- HTML5 and semantic markup
+- CSS3 and responsive web design
+- JavaScript (ES6+)
+- DOM manipulation
+- Bootstrap
+- EJS templating
+- React and Redux fundamentals
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Technologies">
+</p>
+
+- Node.js and Express.js
+- RESTful API development
+- External API integration
+- Routing and middleware
+- MVC application architecture
+- Authentication and authorization fundamentals
+- Server-side validation and error handling
+- Asynchronous JavaScript and async/await
+
+### Databases
+
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" alt="Database Technologies">
+</p>
+
+- PostgreSQL
+- MongoDB Atlas
+- MySQL fundamentals
+- SQL queries and relational database design
+- CRUD operations
+- SQL JOINs and parameterized queries
+- Relational and NoSQL databases
+
+### Programming Languages
+
+<p>
+  <img src="https://skillicons.dev/icons?i=js,python,cs" alt="Programming Languages">
+</p>
+
+- JavaScript
+- Python
+- C#
+- SQL
+
+### Tools & Platforms
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,aws,figma" alt="Development Tools">
+</p>
+
+- Git and GitHub
+- Visual Studio Code
+- Swagger UI / OpenAPI
+- Render
+- AWS fundamentals and lab experience
+- Figma
+- Trello and Kanban
+
+### Development Practices
+
+- Version control and collaboration
+- Software testing fundamentals
+- Debugging and troubleshooting
+- Code reviews
+- Technical documentation
+- Agile and Kanban practices
+- Responsive design
+- Web accessibility fundamentals
+
+---
+
+## 🚀 Featured Projects
+
+### 01. 📚 Books and Authors RESTful API
+
+**Technologies:** `Node.js` `Express.js` `MongoDB Atlas` `Swagger UI`
+
+A backend application designed to manage book and author information through RESTful API endpoints.
+
+**Highlights**
+- RESTful API architecture
+- CRUD operations for books and authors
+- MongoDB Atlas integration
+- Express routing and backend logic
+- API documentation using Swagger UI
+
+[Explore my GitHub repositories →](https://github.com/efmomoh)
+
+### 02. 🗄️ PostgreSQL Service Project Application
+
+**Technologies:** `Node.js` `Express.js` `PostgreSQL` `EJS` `HTML` `CSS` `JavaScript`
+
+A database-driven web application for managing service organizations, projects, and project categories.
+
+**Highlights**
+- PostgreSQL database integration
+- MVC-style application structure
+- Express routes, controllers, and model functions
+- SQL queries and relational database operations
+- Dynamic page rendering with EJS
+- Authentication and authorization functionality
+
+[Explore my GitHub repositories →](https://github.com/efmomoh)
+
+### 03. 🌦️ Weather Forecast Application
+
+**Technologies:** `JavaScript` `HTML5` `CSS3` `REST API`
+
+A web application that retrieves weather information from an external API and displays the results through a user-friendly interface.
+
+**Highlights**
+- External REST API integration
+- Weather data retrieval
+- JavaScript-based data handling
+- Dynamic presentation of API responses
+- Frontend development and debugging
+
+[Explore my GitHub repositories →](https://github.com/efmomoh)
+
+### 04. 🛒 E-Commerce Web Application
+
+**Technologies:** `HTML5` `CSS3` `JavaScript` `Git` `GitHub`
+
+A collaborative web development project focused on building an e-commerce application.
+
+**Highlights**
+- Frontend development
+- Responsive user interfaces
+- Team collaboration
+- Git and GitHub version control
+- Collaborative project development
+
+[Explore my GitHub repositories →](https://github.com/efmomoh)
+
+### 05. 🌐 Responsive Conference Website
+
+**Technologies:** `HTML5` `CSS3` `JavaScript` `Bootstrap`
+
+A responsive website developed to demonstrate frontend development and web design principles.
+
+**Highlights**
+- Responsive layouts
+- Mobile-first design
+- Structured HTML pages
+- CSS styling and Bootstrap components
+- JavaScript functionality
+
+[Explore my GitHub repositories →](https://github.com/efmomoh)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=efmomoh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub Statistics">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=efmomoh&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages">
+
+<br><br>
+
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=efmomoh&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak">
+
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in connecting with fellow developers, learning from experienced professionals, sharing ideas, and exploring opportunities to contribute to meaningful software projects.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/efmomoh">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn">
+</a>
+<a href="mailto:efmomoh25@gmail.com">
+  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an Email">
+</a>
+<a href="https://github.com/efmomoh">
+  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub">
+</a>
+
+<br><br>
+
+### 💡 ENGINEER · BUILD · SOLVE · INNOVATE
+
+*Turning ideas into practical software solutions, one project at a time.* 🚀
+
+</div>
